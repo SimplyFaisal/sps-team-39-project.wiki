@@ -25,7 +25,7 @@ Now we have to set up a debug configuration that tells the debugger how to actua
 ## 3. Set a break point 
 Set a break point by navigating to your code and clicking to the left of the line number that you want the debugger to break at.
 
-## Launch the debug configuration
-4. Return to the debug panel. Make sure the debug configuration that you set up in step #2 is displayed next to the green arrow. Click the green arrow. You should see a lot of output in the console as your application is launched. Click the web preview button near the top right and navigate to the page that triggers your break point. Return to the editor and your code should be paused at the breakpoint that you set in step 3. 
+## 4. Launch the debug configuration
+Return to the debug panel. Make sure the debug configuration that you set up in step #2 is displayed next to the green arrow. Click the green arrow. You should see a lot of output in the console as your application is launched. Click the web preview button near the top right and navigate to the page that triggers your break point. Return to the editor and your code should be paused at the breakpoint that you set in step 3. 
 
   
