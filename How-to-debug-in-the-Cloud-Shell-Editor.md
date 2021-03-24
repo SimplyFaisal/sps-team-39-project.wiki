@@ -10,6 +10,7 @@ Listening for transport dt_socket at address: 8000
 ```
 
 Up until now you've been using the `mvn` command to run your application. `mvnDebug` differs from `mvn` in that it passes additional commands to the Java Virtual Machine which enables a debugger to "hook" into your running application. 
+
 ## 2. Set a remote debug configuration
 Now we have to set up a debug configuration that tells the debugger how to actually attach to our applicaiton. Click on the bug icon on the left hand side of the editor. Then click on the drop down to the right of the green arrow. Select the "Add Configuration" option. This should open a launch.json file in the editor with several options. Scroll down and click "Java: Attach to Remote Program". Add the following to  the configuration "configurations" list:
 ```
